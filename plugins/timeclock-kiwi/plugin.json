@@ -1,0 +1,21 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "timeclock-kiwi",
+  "displayName": "Timeclock.Kiwi",
+  "version": "1.0.0",
+  "description": "Ask about your team's timesheets, rosters, time off and jobs in Timeclock.Kiwi, and make changes with your own permissions.",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "Who is clocked in right now?",
+    "How many hours did my team work last week?",
+    "Show me the time off requests waiting for approval"
+  ],
+  "author": {
+    "name": "Timeclock.Kiwi",
+    "email": "support@timeclock.kiwi",
+    "url": "https://timeclock.kiwi"
+  },
+  "homepage": "https://timeclock.kiwi/ai",
+  "repository": "https://github.com/timeclock-kiwi/timeclock-kiwi-mcp",
+  "keywords": ["time-clock", "timesheets", "rostering", "shift-scheduling", "time-off", "attendance", "payroll"]
+}
