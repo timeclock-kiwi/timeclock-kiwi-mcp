@@ -1,0 +1,10 @@
+{
+  "name": "timeclock-kiwi",
+  "version": "1.0.0",
+  "description": "Timesheets, rosters, time off and jobs in Timeclock.Kiwi. Sign in with your own account; risky changes are confirmed by you first.",
+  "mcpServers": {
+    "timeclock": {
+      "httpUrl": "https://timeclock.kiwi/mcp"
+    }
+  }
+}

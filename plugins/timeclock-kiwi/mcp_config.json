@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "timeclock": {
+      "url": "https://timeclock.kiwi/mcp"
+    }
+  }
+}
