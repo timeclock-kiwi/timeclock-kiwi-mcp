@@ -16,6 +16,18 @@ This repository only holds the files AI apps and plugin marketplaces need to con
 
 ## Connect
 
+**GitHub Copilot in VS Code** (agent mode): install Timeclock.Kiwi from the MCP servers list in the Extensions view, or add it to `.vscode/mcp.json`:
+
+```json
+{
+  "servers": {
+    "timeclock": { "type": "http", "url": "https://timeclock.kiwi/mcp" }
+  }
+}
+```
+
+Start the server, sign in to Timeclock.Kiwi in the browser window that opens, then ask Copilot Chat in agent mode.
+
 **Claude** (claude.ai, Claude Desktop): Settings > Connectors > Add custom connector, URL `https://timeclock.kiwi/mcp`.
 
 **Claude Code**
@@ -32,16 +44,6 @@ gemini extensions install https://github.com/timeclock-kiwi/timeclock-kiwi-mcp
 
 **Google Antigravity**: install the plugin in [`plugins/timeclock-kiwi`](plugins/timeclock-kiwi), or add a remote MCP server with the URL `https://timeclock.kiwi/mcp`.
 
-**VS Code** (GitHub Copilot agent mode), in `.vscode/mcp.json`:
-
-```json
-{
-  "servers": {
-    "timeclock": { "type": "http", "url": "https://timeclock.kiwi/mcp" }
-  }
-}
-```
-
 **Any other MCP client**: add a remote (Streamable HTTP) server with the URL `https://timeclock.kiwi/mcp`.
 
 ## You stay in control
@@ -51,7 +53,33 @@ gemini extensions install https://github.com/timeclock-kiwi/timeclock-kiwi-mcp
 - Billing, closing the account, passwords and sign in security are never available to AI apps.
 - You or an admin can disconnect any AI app at any time in Settings > API.
 
-The tools are listed in the [plugin README](plugins/timeclock-kiwi/README.md).
+## Tools
+
+| Tool | What it does |
+| --- | --- |
+| `get_my_account` | Who you are, your company, today's date and timezone |
+| `list_people`, `list_groups` | People and groups you can see |
+| `get_live_status` | Who is clocked in, on a break or not started yet |
+| `get_timesheets` | Worked times and hours for people, groups and pay periods |
+| `get_roster` | Rostered shifts between two dates |
+| `get_attendance_report` | No-shows, late starts, early finishes and missed clock outs against the roster |
+| `list_time_off` | Time off requests and approved leave |
+| `list_jobs` | Jobs with their budget, due date and hours logged |
+| `review_time_off_request`, `add_time_off` | Approve or decline time off, or add approved time off |
+| `fix_shift_times`, `add_worked_shift` | Fix a missed clock out, add worked time |
+| `add_roster_shift`, `create_roster_week` | Add rostered shifts, or create a draft roster week (optionally copying another week) |
+| `create_job`, `update_job` | Create or change jobs |
+| `search_portal_actions`, `describe_portal_action`, `run_portal_action` | Reach almost everything else in the Timeclock.Kiwi portal: people, groups, kiosks, time off, tasks, visitors, safety and payroll exports |
+| `check_confirmation` | Check whether you have confirmed a risky change |
+
+## Example prompts
+
+- "Who is clocked in right now?"
+- "How many hours did my team work last week?"
+- "Show me the time off requests waiting for approval and approve Sam's."
+- "Jordan forgot to clock out yesterday, they finished at 5pm. Fix it."
+- "Add a 9 to 5 shift for Priya on Saturday in the Cafe roster."
+- "Who was late or didn't turn up for their shift this week?"
 
 ## What's here
 

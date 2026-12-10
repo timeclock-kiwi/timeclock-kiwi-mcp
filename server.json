@@ -3,8 +3,9 @@
   "name": "kiwi.timeclock/timeclock",
   "title": "Timeclock.Kiwi",
   "description": "Timesheets, rosters, time off, jobs and kiosks in Timeclock.Kiwi. Risky changes are confirmed first.",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "websiteUrl": "https://timeclock.kiwi/ai",
+  "repository": { "url": "https://github.com/timeclock-kiwi/timeclock-kiwi-mcp", "source": "github" },
   "icons": [
     { "src": "https://timeclock.kiwi/circle-icon-v2.png", "mimeType": "image/png", "sizes": ["648x648"] }
   ],
